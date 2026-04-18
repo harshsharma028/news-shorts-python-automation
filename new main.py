@@ -15,9 +15,9 @@ from typing import List, Dict, Any, Optional, Tuple
 # ================== CONFIG ==================
 # Prefer environment variables if provided; otherwise fall back to the constants below.
 NEWS_API_KEY = os.getenv("NEWS_API_KEY", "16f548b5b2ca42fa902ca51183f1673d")  # NewsAPI docs show language param support on endpoints like /everything and /top-headlines[4].
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "AIzaSyAz3FKXddy3WDXznLtP1b1tZk1r0QmQXfg")  # Gemini API generateContent response exposes candidates with parts[].text[9][12].
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "AIzaSyDVQKqlBEQ9zEw6z0USMpUBoXAuzaI-KzA")  # Gemini API generateContent response exposes candidates with parts[].text[9][12].
 OUTPUT_DIR = os.getenv("OUTPUT_DIR", "final_youtube_shots")
-NEWS_LIMIT = int(os.getenv("NEWS_LIMIT", "3"))
+NEWS_LIMIT = int(os.getenv("NEWS_LIMIT", "1"))
 REQUEST_TIMEOUT = float(os.getenv("REQUEST_TIMEOUT", "20"))
 
 # Load Whisper model once at module import to avoid repeated heavy loads.
